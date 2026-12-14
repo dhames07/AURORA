@@ -1,0 +1,15 @@
+<resources>
+    <style name="Theme.Aurora" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#090D18</item>
+        <item name="android:navigationBarColor">#090D18</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+    <style name="Theme.Aurora.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#090E19</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_aurora_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.Aurora</item>
+    </style>
+</resources>
